@@ -15,6 +15,7 @@ NJ.normPhone=normPhone;
 var cache=null;
 NJ.api={
  catalog:function(){
+  if(!cache&&window.NJ_DATA)cache=window.NJ_DATA; /* single-file preview build embeds the data */
   if(cache)return Promise.resolve(cache);
   return Promise.all([j('data/products.json'),j('data/categories.json'),j('data/settings.json'),j('data/pages.json')]).then(function(r){cache={products:r[0],categories:r[1],settings:r[2],pages:r[3]};return cache});
  },

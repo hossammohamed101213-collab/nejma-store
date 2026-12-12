@@ -1,6 +1,6 @@
 /* Nejma · Cinema Red identity. Colours and fonts live in :root so they are easy to change. */
 :root{--bg:#12080A;--bg2:#1B0C10;--panel:#221015;--ink:#F3E6CF;--mut:#B8A18C;--acc:#E0C089;--red:#B5122D;--red2:#D11A38;--line:rgba(224,192,137,.22);
- --disp:'DM Serif Display','El Messiri',serif;--body:'El Messiri','DM Serif Display',system-ui,sans-serif;--ease:cubic-bezier(.2,.8,.2,1)}
+ --disp:'DM Serif Display','El Messiri',serif;--body:'El Messiri','DM Serif Display',system-ui,sans-serif;--ease:cubic-bezier(.2,.8,.2,1);color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:radial-gradient(100% 420px at 50% 0,#3A0913,transparent 80%),var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom,0)}
@@ -289,7 +289,8 @@ input[type=range]{accent-color:var(--acc);padding:0!important;border:0!important
 .sticky-buy{position:fixed;inset-inline:0;bottom:0;z-index:55;display:none;align-items:center;justify-content:space-between;gap:12px;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));background:rgba(27,12,16,.96);border-top:1px solid var(--line);transform:translateY(100%);transition:transform .35s var(--ease)}
 .sticky-buy>div{display:grid;min-width:0}.sticky-buy b{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sticky-buy span{color:var(--acc);font-size:14px}
 .sticky-buy.on{transform:none}
-@media(max-width:859px){.sticky-buy{display:flex}.on-pdp .wa-fab{display:none}}
+@media(max-width:859px){.sticky-buy{display:flex}}
+.on-pdp .wa-fab{display:none}
 
 /* checkout, forms, account */
 .co{display:grid;gap:30px;padding-bottom:50px}
