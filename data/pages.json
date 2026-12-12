@@ -1,0 +1,62 @@
+{
+ "about": {
+  "title": {
+   "en": "About Nejma",
+   "ar": "عن نجمة"
+  },
+  "body": [
+   {
+    "en": "Placeholder page. Add your text here once it is decided. Nothing on this page is a real policy yet.",
+    "ar": "صفحة تجريبية. أضف نصك هنا بعد اعتماده. لا يوجد على هذه الصفحة أي سياسة حقيقية بعد."
+   }
+  ]
+ },
+ "shipping": {
+  "title": {
+   "en": "Shipping",
+   "ar": "الشحن"
+  },
+  "body": [
+   {
+    "en": "Placeholder page. Add your text here once it is decided. Nothing on this page is a real policy yet.",
+    "ar": "صفحة تجريبية. أضف نصك هنا بعد اعتماده. لا يوجد على هذه الصفحة أي سياسة حقيقية بعد."
+   }
+  ]
+ },
+ "returns": {
+  "title": {
+   "en": "Returns & exchanges",
+   "ar": "الاستبدال والاسترجاع"
+  },
+  "body": [
+   {
+    "en": "Placeholder page. Add your text here once it is decided. Nothing on this page is a real policy yet.",
+    "ar": "صفحة تجريبية. أضف نصك هنا بعد اعتماده. لا يوجد على هذه الصفحة أي سياسة حقيقية بعد."
+   }
+  ]
+ },
+ "privacy": {
+  "title": {
+   "en": "Privacy",
+   "ar": "الخصوصية"
+  },
+  "body": [
+   {
+    "en": "Placeholder page. Add your text here once it is decided. Nothing on this page is a real policy yet.",
+    "ar": "صفحة تجريبية. أضف نصك هنا بعد اعتماده. لا يوجد على هذه الصفحة أي سياسة حقيقية بعد."
+   }
+  ]
+ },
+ "terms": {
+  "title": {
+   "en": "Terms of use",
+   "ar": "شروط الاستخدام"
+  },
+  "body": [
+   {
+    "en": "Placeholder page. Add your text here once it is decided. Nothing on this page is a real policy yet.",
+    "ar": "صفحة تجريبية. أضف نصك هنا بعد اعتماده. لا يوجد على هذه الصفحة أي سياسة حقيقية بعد."
+   }
+  ]
+ }
+}

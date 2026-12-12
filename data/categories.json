@@ -1,0 +1,9 @@
+[
+  { "id": "makeup",    "kind": "tint",    "name": { "en": "Makeup & Face",        "ar": "المكياج والوجه" } },
+  { "id": "eyes",      "kind": "palette", "name": { "en": "Eyes & Lashes",        "ar": "العيون والرموش" } },
+  { "id": "lips",      "kind": "lipstick","name": { "en": "Lips",                 "ar": "الشفاه" } },
+  { "id": "skincare",  "kind": "serum",   "name": { "en": "Skincare",             "ar": "العناية بالبشرة" } },
+  { "id": "hair",      "kind": "oil",     "name": { "en": "Haircare",             "ar": "العناية بالشعر" } },
+  { "id": "fragrance", "kind": "perfume", "name": { "en": "Fragrance",            "ar": "العطور" } },
+  { "id": "tools",     "kind": "brush",   "name": { "en": "Tools & Accessories",  "ar": "الأدوات والإكسسوارات" } }
+]

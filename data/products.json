@@ -1,0 +1,447 @@
+[
+ {
+  "id": "velvet-lip",
+  "cat": "lips",
+  "kind": "lipstick",
+  "price": 95,
+  "badge": "new",
+  "stock": 24,
+  "shades": [
+   {
+    "n": {
+     "en": "Shade 01",
+     "ar": "درجة 01"
+    },
+    "hex": "#B5122D"
+   },
+   {
+    "n": {
+     "en": "Shade 02",
+     "ar": "درجة 02"
+    },
+    "hex": "#8E2A3A"
+   },
+   {
+    "n": {
+     "en": "Shade 03",
+     "ar": "درجة 03"
+    },
+    "hex": "#D2697B"
+   },
+   {
+    "n": {
+     "en": "Shade 04",
+     "ar": "درجة 04"
+    },
+    "hex": "#6B0F1F"
+   }
+  ],
+  "name": {
+   "en": "Velvet Lip Colour",
+   "ar": "أحمر شفاه مخملي"
+  },
+  "desc": {
+   "en": "Sample product description. Replace with the supplier's approved text.",
+   "ar": "وصف تجريبي للمنتج. استبدله بالنص المعتمد من المورّد."
+  },
+  "sample": true,
+  "sale": null,
+  "pans": null,
+  "sizes": null,
+  "ingredients": null,
+  "usage": null
+ },
+ {
+  "id": "lip-liner",
+  "cat": "lips",
+  "kind": "pencil",
+  "price": 55,
+  "badge": "best",
+  "stock": 40,
+  "shades": [
+   {
+    "n": {
+     "en": "Shade 01",
+     "ar": "درجة 01"
+    },
+    "hex": "#8E2A3A"
+   },
+   {
+    "n": {
+     "en": "Shade 02",
+     "ar": "درجة 02"
+    },
+    "hex": "#B5122D"
+   },
+   {
+    "n": {
+     "en": "Shade 03",
+     "ar": "درجة 03"
+    },
+    "hex": "#A0522D"
+   }
+  ],
+  "name": {
+   "en": "Lip Liner",
+   "ar": "قلم تحديد الشفاه"
+  },
+  "desc": {
+   "en": "Sample product description. Replace with the supplier's approved text.",
+   "ar": "وصف تجريبي للمنتج. استبدله بالنص المعتمد من المورّد."
+  },
+  "sample": true,
+  "sale": null,
+  "pans": null,
+  "sizes": null,
+  "ingredients": null,
+  "usage": null
+ },
+ {
+  "id": "skin-tint",
+  "cat": "makeup",
+  "kind": "tint",
+  "price": 120,
+  "badge": "best",
+  "stock": 18,
+  "shades": [
+   {
+    "n": {
+     "en": "Shade 01",
+     "ar": "درجة 01"
+    },
+    "hex": "#F1D3B8"
+   },
+   {
+    "n": {
+     "en": "Shade 02",
+     "ar": "درجة 02"
+    },
+    "hex": "#E2B895"
+   },
+   {
+    "n": {
+     "en": "Shade 03",
+     "ar": "درجة 03"
+    },
+    "hex": "#C99770"
+   },
+   {
+    "n": {
+     "en": "Shade 04",
+     "ar": "درجة 04"
+    },
+    "hex": "#A8734F"
+   },
+   {
+    "n": {
+     "en": "Shade 05",
+     "ar": "درجة 05"
+    },
+    "hex": "#7B4E34"
+   }
+  ],
+  "name": {
+   "en": "Skin Tint",
+   "ar": "تنت للبشرة"
+  },
+  "desc": {
+   "en": "Sample product description. Replace with the supplier's approved text.",
+   "ar": "وصف تجريبي للمنتج. استبدله بالنص المعتمد من المورّد."
+  },
+  "sample": true,
+  "sale": null,
+  "pans": null,
+  "sizes": null,
+  "ingredients": null,
+  "usage": null
+ },
+ {
+  "id": "setting-powder",
+  "cat": "makeup",
+  "kind": "powder",
+  "price": 85,
+  "badge": "new",
+  "stock": 30,
+  "shades": [
+   {
+    "n": {
+     "en": "Shade 01",
+     "ar": "درجة 01"
+    },
+    "hex": "#EBD2B7"
+   },
+   {
+    "n": {
+     "en": "Shade 02",
+     "ar": "درجة 02"
+    },
+    "hex": "#D2A981"
+   },
+   {
+    "n": {
+     "en": "Shade 03",
+     "ar": "درجة 03"
+    },
+    "hex": "#A87A56"
+   }
+  ],
+  "name": {
+   "en": "Setting Powder",
+   "ar": "بودرة التثبيت"
+  },
+  "desc": {
+   "en": "Sample product description. Replace with the supplier's approved text.",
+   "ar": "وصف تجريبي للمنتج. استبدله بالنص المعتمد من المورّد."
+  },
+  "sample": true,
+  "sale": null,
+  "pans": null,
+  "sizes": null,
+  "ingredients": null,
+  "usage": null
+ },
+ {
+  "id": "eye-palette",
+  "cat": "eyes",
+  "kind": "palette",
+  "price": 160,
+  "sale": 135,
+  "badge": "best",
+  "stock": 12,
+  "shades": [],
+  "pans": [
+   "#C9A24B",
+   "#8E2A3A",
+   "#E6D3A3",
+   "#6B0F1F",
+   "#B5122D",
+   "#F3E6CF"
+  ],
+  "name": {
+   "en": "Eye Palette",
+   "ar": "باليت العيون"
+  },
+  "desc": {
+   "en": "Sample product description. Replace with the supplier's approved text.",
+   "ar": "وصف تجريبي للمنتج. استبدله بالنص المعتمد من المورّد."
+  },
+  "sample": true,
+  "sizes": null,
+  "ingredients": null,
+  "usage": null
+ },
+ {
+  "id": "lash-mascara",
+  "cat": "eyes",
+  "kind": "mascara",
+  "price": 75,
+  "badge": "new",
+  "stock": 3,
+  "shades": [],
+  "name": {
+   "en": "Lash Mascara",
+   "ar": "ماسكارا الرموش"
+  },
+  "desc": {
+   "en": "Sample product description. Replace with the supplier's approved text.",
+   "ar": "وصف تجريبي للمنتج. استبدله بالنص المعتمد من المورّد."
+  },
+  "sample": true,
+  "sale": null,
+  "pans": null,
+  "sizes": null,
+  "ingredients": null,
+  "usage": null
+ },
+ {
+  "id": "daily-serum",
+  "cat": "skincare",
+  "kind": "serum",
+  "price": 140,
+  "badge": "best",
+  "stock": 20,
+  "shades": [],
+  "sizes": [
+   {
+    "l": "30 ml",
+    "p": 140
+   },
+   {
+    "l": "50 ml",
+    "p": 210
+   }
+  ],
+  "ingredients": {
+   "en": "Ingredients list placeholder. Add only from the supplier's approved data.",
+   "ar": "قائمة المكونات تجريبية. أضفها فقط من بيانات المورّد المعتمدة."
+  },
+  "name": {
+   "en": "Daily Serum",
+   "ar": "سيروم يومي"
+  },
+  "desc": {
+   "en": "Sample product description. Replace with the supplier's approved text.",
+   "ar": "وصف تجريبي للمنتج. استبدله بالنص المعتمد من المورّد."
+  },
+  "sample": true,
+  "sale": null,
+  "pans": null,
+  "usage": null
+ },
+ {
+  "id": "day-cream",
+  "cat": "skincare",
+  "kind": "jar",
+  "price": 130,
+  "stock": 15,
+  "shades": [],
+  "name": {
+   "en": "Day Cream",
+   "ar": "كريم نهاري"
+  },
+  "desc": {
+   "en": "Sample product description. Replace with the supplier's approved text.",
+   "ar": "وصف تجريبي للمنتج. استبدله بالنص المعتمد من المورّد."
+  },
+  "sample": true,
+  "sale": null,
+  "badge": null,
+  "pans": null,
+  "sizes": null,
+  "ingredients": null,
+  "usage": null
+ },
+ {
+  "id": "hair-oil",
+  "cat": "hair",
+  "kind": "oil",
+  "price": 110,
+  "badge": "best",
+  "stock": 22,
+  "shades": [],
+  "sizes": [
+   {
+    "l": "50 ml",
+    "p": 110
+   },
+   {
+    "l": "100 ml",
+    "p": 180
+   }
+  ],
+  "name": {
+   "en": "Hair Oil",
+   "ar": "زيت الشعر"
+  },
+  "desc": {
+   "en": "Sample product description. Replace with the supplier's approved text.",
+   "ar": "وصف تجريبي للمنتج. استبدله بالنص المعتمد من المورّد."
+  },
+  "sample": true,
+  "sale": null,
+  "pans": null,
+  "ingredients": null,
+  "usage": null
+ },
+ {
+  "id": "hair-mask",
+  "cat": "hair",
+  "kind": "jar",
+  "price": 130,
+  "sale": 99,
+  "stock": 9,
+  "shades": [],
+  "name": {
+   "en": "Hair Mask",
+   "ar": "ماسك الشعر"
+  },
+  "desc": {
+   "en": "Sample product description. Replace with the supplier's approved text.",
+   "ar": "وصف تجريبي للمنتج. استبدله بالنص المعتمد من المورّد."
+  },
+  "sample": true,
+  "badge": null,
+  "pans": null,
+  "sizes": null,
+  "ingredients": null,
+  "usage": null
+ },
+ {
+  "id": "eau-de-parfum",
+  "cat": "fragrance",
+  "kind": "perfume",
+  "price": 260,
+  "badge": "new",
+  "stock": 14,
+  "shades": [],
+  "sizes": [
+   {
+    "l": "50 ml",
+    "p": 260
+   },
+   {
+    "l": "100 ml",
+    "p": 380
+   }
+  ],
+  "name": {
+   "en": "Eau de Parfum",
+   "ar": "ماء العطر"
+  },
+  "desc": {
+   "en": "Sample product description. Replace with the supplier's approved text.",
+   "ar": "وصف تجريبي للمنتج. استبدله بالنص المعتمد من المورّد."
+  },
+  "sample": true,
+  "sale": null,
+  "pans": null,
+  "ingredients": null,
+  "usage": null
+ },
+ {
+  "id": "brush-set",
+  "cat": "tools",
+  "kind": "brush",
+  "price": 90,
+  "stock": 26,
+  "shades": [],
+  "name": {
+   "en": "Makeup Brush",
+   "ar": "فرشاة مكياج"
+  },
+  "desc": {
+   "en": "Sample product description. Replace with the supplier's approved text.",
+   "ar": "وصف تجريبي للمنتج. استبدله بالنص المعتمد من المورّد."
+  },
+  "sample": true,
+  "sale": null,
+  "badge": null,
+  "pans": null,
+  "sizes": null,
+  "ingredients": null,
+  "usage": null
+ },
+ {
+  "id": "blending-sponge",
+  "cat": "tools",
+  "kind": "sponge",
+  "price": 35,
+  "stock": 50,
+  "shades": [],
+  "name": {
+   "en": "Blending Sponge",
+   "ar": "إسفنجة مزج"
+  },
+  "desc": {
+   "en": "Sample product description. Replace with the supplier's approved text.",
+   "ar": "وصف تجريبي للمنتج. استبدله بالنص المعتمد من المورّد."
+  },
+  "sample": true,
+  "sale": null,
+  "badge": null,
+  "pans": null,
+  "sizes": null,
+  "ingredients": null,
+  "usage": null
+ }
+]

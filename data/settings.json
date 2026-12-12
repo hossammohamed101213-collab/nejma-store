@@ -1,0 +1,24 @@
+{
+  "_help": "Edit texts, phone and options here. No code changes needed.",
+  "brand": { "en": "Nejma", "ar": "نجمة" },
+  "phone": "+971567371542",
+  "whatsapp": "971567371542",
+  "email": null,
+  "currency": { "en": "AED", "ar": "د.إ" },
+  "announcement": { "en": "Announcement bar — editable sample text", "ar": "شريط الإعلانات — نص تجريبي قابل للتعديل" },
+  "showSampleBadge": true,
+  "emirates": [
+    { "id": "ad", "en": "Abu Dhabi", "ar": "أبوظبي" },
+    { "id": "dx", "en": "Dubai", "ar": "دبي" },
+    { "id": "sh", "en": "Sharjah", "ar": "الشارقة" },
+    { "id": "aj", "en": "Ajman", "ar": "عجمان" },
+    { "id": "uq", "en": "Umm Al Quwain", "ar": "أم القيوين" },
+    { "id": "rk", "en": "Ras Al Khaimah", "ar": "رأس الخيمة" },
+    { "id": "fj", "en": "Fujairah", "ar": "الفجيرة" }
+  ],
+  "reviews": [
+    { "name": { "en": "Customer name", "ar": "اسم العميل" }, "text": { "en": "Sample review text. Replace with real customer feedback.", "ar": "نص تقييم تجريبي. استبدله بآراء عملائك الحقيقية." }, "stars": 5 },
+    { "name": { "en": "Customer name", "ar": "اسم العميل" }, "text": { "en": "Sample review text. Replace with real customer feedback.", "ar": "نص تقييم تجريبي. استبدله بآراء عملائك الحقيقية." }, "stars": 5 },
+    { "name": { "en": "Customer name", "ar": "اسم العميل" }, "text": { "en": "Sample review text. Replace with real customer feedback.", "ar": "نص تقييم تجريبي. استبدله بآراء عملائك الحقيقية." }, "stars": 5 }
+  ]
+}
