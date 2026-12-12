@@ -2,7 +2,7 @@
 var NJ=window.NJ=window.NJ||{};
 var D={
  skip:['تخطَّ إلى المحتوى','Skip to content'],
- menu:['القائمة','Menu'],close:['إغلاق','Close'],search:['بحث','Search'],account:['حسابي','Account'],wish:['المفضلة','Wishlist'],bag:['السلة','Bag'],
+ menu:['القائمة','Menu'],dec:['تقليل الكمية','Decrease quantity'],inc:['زيادة الكمية','Increase quantity'],errMail:['بريد إلكتروني غير صحيح','Invalid email address'],errCrypto:['المتصفح ده مش بيدعم التسجيل الآمن. افتح الموقع من رابط https.','This browser cannot sign in securely. Open the site over https.'],pause:['إيقاف مؤقت','Pause'],revN:['التقييم','Review'],close:['إغلاق','Close'],search:['بحث','Search'],account:['حسابي','Account'],wish:['المفضلة','Wishlist'],bag:['السلة','Bag'],
  home:['الرئيسية','Home'],
  searchPh:['ابحث عن منتج','Search for a product'],noRes:['مفيش نتائج','No results'],noResSub:['جرّب كلمة تانية أو امسح الفلاتر.','Try another word or clear the filters.'],clear:['مسح الفلاتر','Clear filters'],
  eyebrow:['مجموعة جديدة · نموذج','New collection · sample'],

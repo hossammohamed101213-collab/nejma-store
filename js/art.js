@@ -26,13 +26,15 @@ function inner(k,c,pans){
 }
 /* view 0 = front, 1 = close-up, 2 = lineup of shades */
 NJ.art=function(p,accent,view){
- var c={b:DEF.b,c:DEF.c,a:accent||DEF.a,g:DEF.g},k=p.kind||p;
+ var KINDS={lipstick:1,serum:1,tint:1,palette:1,oil:1,powder:1,perfume:1,brush:1,pencil:1,mascara:1,jar:1,sponge:1};
+ if(typeof p==='string')p={kind:p};if(!p||!KINDS[p.kind])p={kind:'jar'};
+ var hx=function(v,f){return typeof v==='string'&&/^#[0-9a-fA-F]{3,8}$/.test(v)?v:f};accent=hx(accent,null);var c={b:DEF.b,c:DEF.c,a:accent||DEF.a,g:DEF.g},k=p.kind;
  if(typeof p==='string')p={kind:p};
- if(!accent&&p.shades&&p.shades[0])c.a=p.shades[0].hex;
+ if(!accent&&p.shades&&p.shades[0])c.a=hx(p.shades[0].hex,DEF.a);
  view=view||0;
  if(view===1)return '<svg viewBox="40 30 120 140" aria-hidden="true">'+inner(p.kind,c,p.pans)+'</svg>';
  if(view===2){var sh=(p.shades&&p.shades.length?p.shades:[{hex:c.a},{hex:c.a},{hex:c.a}]).slice(0,3),o='';
-  sh.forEach(function(s,i){var cc={b:c.b,c:c.c,a:s.hex,g:c.g};o+='<g transform="translate('+(i*130-10)+' '+(i===1?0:14)+') scale('+(i===1?1:.9)+')">'+inner(p.kind,cc,p.pans)+'</g>'});
+  sh.forEach(function(s,i){var cc={b:c.b,c:c.c,a:hx(s.hex,DEF.a),g:c.g};o+='<g transform="translate('+(i*130-10)+' '+(i===1?0:14)+') scale('+(i===1?1:.9)+')">'+inner(p.kind,cc,p.pans)+'</g>'});
   return '<svg viewBox="0 0 400 240" aria-hidden="true">'+o+'</svg>';}
  return '<svg viewBox="0 0 200 240" aria-hidden="true">'+inner(p.kind,c,p.pans)+'</svg>';
 };
